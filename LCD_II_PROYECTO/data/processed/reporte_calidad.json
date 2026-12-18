@@ -1,0 +1,38 @@
+{
+  "filas_entrada": 3480,
+  "duplicados_exactos_eliminados": 0,
+  "ids_duplicados": 0,
+  "genero_flag_y_etiqueta_coinciden": true,
+  "fechas_no_parseables": 0,
+  "categorias_antes": {
+    "school": 1277,
+    "competition ": 854,
+    "college": 761,
+    "School": 588
+  },
+  "categorias_nuevas": [],
+  "estados_antes": 75,
+  "estados_despues": 34,
+  "filas_excluidas_por_nulos_clave": 0,
+  "rango_fechas": [
+    "2018-01-01",
+    "2019-12-31"
+  ],
+  "reglas": {
+    "beneficio_inconsistente": 0,
+    "costo_inconsistente": 0,
+    "total_inconsistente": 0
+  },
+  "precios_atipicos_marcados": 78,
+  "filas_salida": 3480,
+  "indicadores": {
+    "ingreso_total_inr": 1589583.51,
+    "pedidos": 3480,
+    "unidades": 3655,
+    "beneficio_inr": 208139.18
+  },
+  "catalogos": {
+    "openlibrary_marketing": 200,
+    "books_toscrape": 60
+  }
+}

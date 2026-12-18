@@ -1,0 +1,32 @@
+# Catálogo de fuentes de ingesta.
+# Cada tabla [sources.<nombre>] es una fuente. "type" decide el conector.
+# enabled = false desactiva una fuente sin borrarla.
+
+[sources.kaggle_books_sold]
+enabled = true
+type = "csv"
+# Descarga manual desde Kaggle (Books Sold Dataset) y guárdalo en esta ruta.
+path = "data/landing/Kaggle_Books-Selling-Records-.csv"
+sep = ","
+required_columns = ["product_name", "item_price", "quantity"]
+
+[sources.openlibrary_marketing]
+enabled = true
+type = "openlibrary"
+query = "marketing"
+max_pages = 2
+required_columns = ["title", "author"]
+
+[sources.books_toscrape]
+enabled = true
+type = "books_scraper"
+max_pages = 3
+delay_seconds = 1.0
+required_columns = ["title", "price_gbp"]
+
+[sources.s3_books_archive]
+# Requiere: pip install boto3 y credenciales AWS configuradas.
+enabled = false
+type = "s3"
+bucket = "mi-bucket-ecommerce"
+key = "raw/books_sold.csv"
